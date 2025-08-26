@@ -25,9 +25,10 @@ const Products = () => {
 
    const handleSearch = (e) => {
     e.preventDefault()
-    if(search.trim() ==="")
-      toast.error("Please provide any text")
-    return;
+    if(search.trim() === ""){
+  toast.error("Please provide any text");
+  return;
+}
   setProducts(
     products.filter((product) =>
       product.title.toLowerCase().includes(search.toLowerCase())
