@@ -12,7 +12,7 @@ const Banner = () => {
       <p className="py-6 text-[15px] text-gray-700">
         "Your One-Stop Online Marketplace for Fashion, Electronics & More"
       </p>
-      <button className="btn bg-gray-500 text-white">Shop Now</button>
+      <button className="btn bg-gray-500 text-white">Shop Now</button>
     </div>
   </div>
 </div>
