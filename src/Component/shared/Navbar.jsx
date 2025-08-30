@@ -1,14 +1,20 @@
 import React from 'react'
+import { Link } from 'react-router';
 
 const Navbar = () => {
       
 
 
 const navItems = [
-    { name: "Home" },
-    { name: "Shop" },
-    { name: "Contact" },
-    { name: "About Us" }
+    { name: "Home",
+      path:"/"
+     },
+    { name: "Contact",
+      path:"/contact"
+     },
+    { name: "About Us",
+      path:"/about us"
+     }
   ];
 
 
@@ -39,7 +45,7 @@ const navItems = [
     <ul className="menu menu-horizontal space-x-5">
        {
     navItems?.map((item,index) =>(
-        <li key={index}>{item.name}</li>
+        <Link to={item.path} key={index}>{item.name}</Link>
 
   ))
   }

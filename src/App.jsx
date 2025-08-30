@@ -1,7 +1,8 @@
 import React from 'react'
 import Navbar from './Component/shared/Navbar';
 import Banner from './Component/Banner';
-import Products from './Component/products/products';
+import ProductsTwo from './Component/products/ProductsTwo';
+
 
 
 export const App = () => {
@@ -9,7 +10,7 @@ export const App = () => {
     <div>
       <Navbar />
       <Banner />
-      <Products />
+      <ProductsTwo />
     </div>
   )
 }
