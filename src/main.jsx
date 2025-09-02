@@ -8,6 +8,9 @@ import { RouterProvider } from 'react-router/dom'
 import Contact from './Component/Contact.jsx'
 import About from './Component/About.jsx'
 import RootLayout from './layout/RootLayout.jsx'
+import Shop from './Component/Shop.jsx'
+import ProductDetails from './Component/ProductDetails.jsx'
+
 
 
 
@@ -22,13 +25,23 @@ const routing = createBrowserRouter([
 
       },
       {
+        path:"/about us",
+        element:<About />
+      },
+      {
+        path:"/shop",
+        element:<Shop />
+      },
+      {
         path:"/contact",
         element:<Contact />
       },
       {
-        path:"/about us",
-        element:<About />
+        path:"/products-details/:id",
+        element:<ProductDetails />,
+
       }
+      
     ]
   },
   

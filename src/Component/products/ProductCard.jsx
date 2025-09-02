@@ -1,5 +1,6 @@
 import React from 'react'
 import Cong from './Cong'
+import { Link } from 'react-router'
 
 const ProductCard = ({product}) => {
   const {title,description,brand,price,tags,thumbnail} = product
@@ -31,11 +32,12 @@ const ProductCard = ({product}) => {
         ))
       }
     </div>
-    <div className='text-pink-600 font-bold'><span className='text-gray-500'>price:</span> {price} TK</div>
+    <div className='text-pink-600 font-bold'><span className='text-gray-500'>price:</span> ${price} TK</div>
 
 
     <div className='w-full space-y-1'>
-      <button  onClick={()=>document.getElementById('my_modal_2').showModal()} className="btn btn-outline  w-full bg-red-500 text-white">Order now</button>
+      <Link to = {`/products-details/${product?.id}`}  onClick={()=>document.getElementById('my_modal_2').showModal()}  className="btn btn-outline  w-full bg-red-500 text-white">
+      Details</Link>
       <button className="btn btn-primary w-full ">Add to cart</button>
     </div>
   </div>

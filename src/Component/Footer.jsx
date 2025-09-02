@@ -2,7 +2,7 @@ import React from 'react'
 
 const Footer = () => {
   return (
-    <div>
+    <div className='max-w-7xl mx-auto'>
         <footer className="footer sm:footer-horizontal bg-gray-400 text-base-content font-semibold p-10">
   <nav>
     <h6 className="footer-title">Services</h6>
